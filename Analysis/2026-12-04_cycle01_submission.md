@@ -1,0 +1,15 @@
+# Analysis 2026-12-04_cycle01
+
+Prior score: 0.143
+
+Recent Kaggle submissions (newest first):
+- id=59297257 score=None status=SubmissionStatus.COMPLETE desc=2026-12-03_cycle01 H-top-peaks
+- id=59243571 score=None status=SubmissionStatus.COMPLETE desc=2026-12-02_cycle01 H-top-peaks
+- id=59200485 score=None status=SubmissionStatus.COMPLETE desc=2026-12-01_cycle01 H-top-peaks
+- id=59175426 score=None status=SubmissionStatus.COMPLETE desc=2026-11-30_cycle03 H-precursor-cut
+- id=59145410 score=None status=SubmissionStatus.COMPLETE desc=2026-11-30_cycle02 H-peak-mz
+- id=59129073 score=None status=SubmissionStatus.COMPLETE desc=2026-11-29_cycle04 H-peaks
+- id=59115887 score=None status=SubmissionStatus.COMPLETE desc=2026-11-29_cycle03 H-precursor-cut
+- id=59094099 score=None status=SubmissionStatus.COMPLETE desc=2026-11-29_cycle02 H-peak-mz
+- id=59076622 score=None status=SubmissionStatus.COMPLETE desc=2026-11-29_cycle01 H-top-peaks
+- id=59064996 score=None status=SubmissionStatus.COMPLETE desc=2026-11-28_cycle03 H-precursor-cut
