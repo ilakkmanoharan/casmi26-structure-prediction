@@ -7546,6 +7546,32 @@
       "config_patch": {
         "PEAK_MZ_TOL": 0.02
       }
+    },
+    {
+      "day": "2026-12-10",
+      "cycle": 1,
+      "tag": "2026-12-10_cycle01",
+      "started_at": "2026-12-10T06:53:54.789235Z",
+      "runner": "github_actions",
+      "submitted": true,
+      "skipped_reason": null,
+      "kernel": "ilakkmanoharan/casmi26-retrieval-symbolic-v01",
+      "kernel_version": 297,
+      "submit_ref": "59639867",
+      "kaggle_id": 59639867,
+      "message": "2026-12-10_cycle01 H-top-peaks",
+      "prior_public_score": 0.143,
+      "public_score": null,
+      "hypothesis": "H-top-peaks",
+      "artifacts": {
+        "research": "Research/2026-12-10_cycle01_methods.md",
+        "analysis": "Analysis/2026-12-10_cycle01_submission.md",
+        "hypothesis": "Hypothesis analysis/2026-12-10_cycle01_hypotheses.md",
+        "spec": "Specs/2026-12-10_cycle01_next_submission_spec.md"
+      },
+      "config_patch": {
+        "TOP_PEAKS": 128
+      }
     }
   ]
 }
